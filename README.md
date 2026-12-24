@@ -1,5 +1,5 @@
 HI, i dont know how GitHub works really,
-but this is the GitHub page for Moddy-MMC1.
+but this is the GitHub page for Moddy
 you can't edit the main branch, might change that idk.
 the code for the modpack will be here, and
 any custom made things will be placed here
