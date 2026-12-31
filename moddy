@@ -1,11 +1,7 @@
-// Moddy - server script
-
-// settings
 const STEP_HEIGHT = 1
 const JUMP_STRENGTH = 0.57          // vanilla = 0.42
 const WITHER_DAMAGE_MULTIPLIER = 1.5
 
-// Order of Wither's Rally:
 const BOSSES = [
   { id: 'bosses_of_mass_destruction:void_blossom', name: 'Void Blossom' },
   { id: 'bosses_of_mass_destruction:lich',         name: 'Night Lich' },
@@ -15,7 +11,6 @@ const BOSSES = [
   { id: 'minecraft:wither',                        name: 'Wither' }
 ]
 
-// progression
 function progress(server) {
   return server.persistentData.getInt('moddyProgress')
 }
@@ -27,7 +22,7 @@ function bossIndex(type) {
   return -1
 }
 
-// movement
+
 function boost(event) {
   let name = event.player.username
   event.server.runCommandSilent(`attribute ${name} minecraft:generic.step_height base set ${STEP_HEIGHT}`)
@@ -37,7 +32,6 @@ function boost(event) {
 PlayerEvents.loggedIn(boost)
 PlayerEvents.respawned(boost)
 
-// stronger wither and making sure you follow the order
 EntityEvents.beforeHurt(event => {
   let attacker = event.source.actual
   if (attacker && attacker.type == 'minecraft:wither') {
