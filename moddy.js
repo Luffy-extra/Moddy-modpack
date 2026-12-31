@@ -1,5 +1,5 @@
 const STEP_HEIGHT = 1
-const JUMP_STRENGTH = 0.57          // vanilla = 0.42
+const JUMP_STRENGTH = 0.57          
 const WITHER_DAMAGE_MULTIPLIER = 1.5
 
 const BOSSES = [
@@ -40,7 +40,7 @@ EntityEvents.beforeHurt(event => {
 
   let index = bossIndex(event.entity.type)
   if (index < 0 || index <= progress(event.server)) return
-  if (event.damage > 1000000) return   // /kill works
+  if (event.damage > 1000000) return  
 
   event.damage = 0
   let player = event.source.player
