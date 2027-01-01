@@ -5,7 +5,7 @@ const BOSSES = [
   { id: 'bosses_of_mass_destruction:void_blossom', name: 'Void Blossom' },
   { id: 'bosses_of_mass_destruction:lich',         name: 'Night Lich' },
   { id: 'bosses_of_mass_destruction:gauntlet',     name: 'Nether Gauntlet' },
-  { id: 'minecraft:wither',                        name: 'Wither' }
+  { id: 'minecraft:wither',                        name: 'Wither' },
   { id: 'minecraft:ender_dragon',                  name: 'Ender Dragon' },
   { id: 'bosses_of_mass_destruction:obsidilith',   name: 'Obsidilith' },
 ]
